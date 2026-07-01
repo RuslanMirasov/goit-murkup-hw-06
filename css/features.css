@@ -1,14 +1,10 @@
 .features {
   display: flex;
-  gap: 24px;
-}
-
-.feature-item {
-  width: calc((100% - 72px) / 4);
+  flex-wrap: wrap;
+  gap: 72px 24px;
 }
 
 .feature-icon {
-  display: flex;
   align-items: center;
   justify-content: center;
   height: 112px;
@@ -16,4 +12,53 @@
   border-radius: 4px;
   background-color: var(--cloud);
   border: 1px solid var(--light-slate);
+}
+
+/*Mobil*/
+@media screen and (max-width: 767px) {
+  .feature-item {
+    width: 100%;
+  }
+
+  .feature-item .headline-3 {
+    text-align: center;
+  }
+
+  .feature-text {
+    max-width: 264px;
+  }
+}
+
+/*Mobil + Tablet*/
+@media screen and (max-width: 1157px) {
+  .feature-icon {
+    display: none;
+  }
+
+  .feature-item .headline-3 {
+    font-size: 36px;
+    line-height: 1.11;
+    font-weight: 700;
+  }
+
+  .feature-text {
+    font-weight: 500;
+  }
+}
+
+/*Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1157px) {
+  .feature-item {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+/*Desctop*/
+@media screen and (min-width: 1158px) {
+  .feature-icon {
+    display: flex;
+  }
+  .feature-item {
+    width: calc((100% - 72px) / 4);
+  }
 }

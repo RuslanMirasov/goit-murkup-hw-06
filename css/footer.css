@@ -1,21 +1,16 @@
 .footer {
   background-color: var(--navy-blue);
   color: var(--cloud);
-  padding: 100px 0px;
 }
 
 .footer .container {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .footer-text {
   max-width: 264px;
   margin-top: 16px;
-}
-
-.footer-info {
-  margin-right: 120px;
-  max-width: 264px;
 }
 
 .footer-socials {
@@ -44,7 +39,6 @@
 .subscribe {
   width: 100%;
   max-width: 453px;
-  margin-left: auto;
 }
 
 .subscribe-form {
@@ -79,7 +73,6 @@
   justify-content: center;
   align-items: center;
   padding: 8px 24px;
-  margin: 0px 0px 0px 24px;
   background-color: var(--iris);
   border-radius: 4px;
   border: none;
@@ -99,4 +92,78 @@
 .button-subscribe-icon {
   fill: var(--white);
   margin-left: 16px;
+}
+
+/*Mobil*/
+@media screen and (max-width: 767px) {
+  .footer .logo {
+    display: block;
+    text-align: center;
+  }
+
+  .footer-title {
+    text-align: center;
+  }
+
+  .footer-info {
+    width: 100%;
+  }
+
+  .footer-socials {
+    margin: 0 auto;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .subscribe-form .input {
+    width: 100%;
+  }
+
+  .button-subscribe {
+    margin-top: 16px;
+  }
+}
+
+/*Mobil + Tablet*/
+@media screen and (max-width: 1157px) {
+  .footer {
+    padding: 96px 0px;
+  }
+
+  .footer .container {
+    gap: 72px 24px;
+  }
+}
+
+/*Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1157px) {
+  .footer .container {
+    max-width: 528px;
+  }
+}
+
+/*Tablet + Desctop*/
+@media screen and (min-width: 768px) {
+  .button-subscribe {
+    margin: 0px 0px 0px 24px;
+  }
+}
+
+/*Desctop*/
+@media screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0px;
+  }
+
+  .footer-info {
+    margin-right: 120px;
+    max-width: 264px;
+  }
+
+  .subscribe {
+    margin-left: auto;
+  }
 }

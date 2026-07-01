@@ -1,9 +1,10 @@
 .header {
-  border-bottom: 1px solid var(--cornflower);
+  background-color: var(--white);
 }
 
 .header .container {
   display: flex;
+  align-items: center;
 }
 
 .logo {
@@ -16,41 +17,42 @@
   text-transform: uppercase;
 }
 
+.header .logo {
+  color: var(--navy-blue);
+}
+
 .logo span {
   color: var(--iris);
 }
 
-.header .logo {
-  padding: 24px 0px;
-  margin-right: 76px;
-  color: var(--navy-blue);
+.burger {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background: none;
+  margin-left: auto;
 }
 
-.navigation,
-.contacts-list {
-  display: flex;
+.navigation {
   gap: 40px;
 }
 
-.navigation .link,
-.contacts-list .link {
+.navigation .link {
   display: block;
   position: relative;
-  padding: 24px 0px;
-  transition: color var(--transition);
-}
-
-.navigation .link {
   font-weight: 500;
   color: var(--navy-blue);
+  padding: 24px 0px;
+  transition: color var(--transition);
 }
 
 .contacts {
   margin-left: auto;
 }
 
-.contacts-list {
-  font-style: normal;
+.contacts-list .link {
+  transition: color var(--transition);
 }
 
 .link:hover,
@@ -68,4 +70,71 @@
   bottom: 0px;
   border-radius: 2px;
   background-color: var(--ocean);
+}
+
+/*Mobil*/
+@media screen and (max-width: 767px) {
+  .header .logo {
+    padding: 16px 0px;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .navigation,
+  .contacts {
+    display: none;
+  }
+}
+
+/*Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1157px) {
+  .header .logo {
+    margin-right: 120px;
+  }
+  .contacts-list {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+  }
+}
+
+/*Tablet + Desctop*/
+@media screen and (min-width: 768px) {
+  .header {
+    border-bottom: 1px solid var(--cornflower);
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .navigation {
+    display: flex;
+  }
+
+  .contacts {
+    display: block;
+  }
+
+  .contacts-list {
+    display: flex;
+  }
+}
+
+/*Desctop*/
+@media screen and (min-width: 1158px) {
+  .header .logo {
+    margin-right: 76px;
+  }
+  .contacts-list {
+    flex-direction: row;
+    gap: 40px;
+  }
+  .contacts-list .link {
+    padding: 24px 0px;
+  }
 }

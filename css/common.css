@@ -66,16 +66,13 @@ button {
   cursor: pointer;
 }
 
-.container {
-  max-width: 1158px;
-  padding-left: 15px;
-  padding-right: 15px;
-  margin-left: auto;
-  margin-right: auto;
+address {
+  font-style: normal;
 }
 
-.section {
-  padding: 120px 0px;
+.container {
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .sr-only {
@@ -94,9 +91,10 @@ button {
 /*--------Typography---------*/
 
 .headline-1 {
-  font-size: 56px;
+  margin: 0px auto;
   font-weight: 700;
   line-height: 1.07142857;
+  color: var(--white);
 }
 
 .headline-2 {
@@ -113,4 +111,54 @@ button {
   line-height: 1.2;
   color: var(--navy-blue);
   margin-bottom: 8px;
+}
+
+/*Mobil*/
+@media screen and (max-width: 767px) {
+  .container {
+    max-width: 320px;
+  }
+
+  .headline-1 {
+    max-width: 216px;
+    font-size: 36px;
+  }
+}
+
+/*Mobil + Tablet*/
+@media screen and (max-width: 1157px) {
+  .section {
+    padding: 96px 0px;
+  }
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/*Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1157px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+/*Tablet + Desctop*/
+@media screen and (min-width: 768px) {
+  .headline-1 {
+    max-width: 496px;
+    font-size: 56px;
+  }
+}
+
+/*Desctop*/
+@media screen and (min-width: 1158px) {
+  .section {
+    padding: 120px 0px;
+  }
+  .container {
+    max-width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
 }
