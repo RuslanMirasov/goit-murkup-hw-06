@@ -122,6 +122,7 @@ address {
   .headline-1 {
     max-width: 216px;
     font-size: 36px;
+    line-height: 1.11;
   }
 }
 
