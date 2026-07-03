@@ -1,5 +1,4 @@
 .mobil-menu {
-  display: block;
   position: fixed;
   width: 100%;
   height: 100%;
@@ -80,4 +79,18 @@
 
 .mobil-menu-contacts-list-link.blue {
   color: var(--iris);
+}
+
+/*Mobil*/
+@media screen and (max-width: 767px) {
+  .mobil-menu {
+    display: block;
+  }
+}
+
+/*Tablet + Desctop*/
+@media screen and (min-width: 768px) {
+  .mobil-menu {
+    display: none;
+  }
 }

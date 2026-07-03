@@ -94,6 +94,7 @@ address {
   margin: 0px auto;
   font-weight: 700;
   line-height: 1.07142857;
+  letter-spacing: 0.02em;
   color: var(--white);
 }
 
